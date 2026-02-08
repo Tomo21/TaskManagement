@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base Styles ─────────────────────────────── */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-surface-50 text-surface-800 font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    @apply bg-accent/20 text-accent-dark;
+  }
+}
+
+/* ── Component Classes ───────────────────────── */
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5
+           bg-accent text-white font-medium rounded-xl
+           hover:bg-accent-dark active:scale-[0.98]
+           transition-all duration-150 ease-out
+           shadow-sm hover:shadow-glow
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5
+           bg-surface-100 text-surface-700 font-medium rounded-xl
+           border border-surface-200
+           hover:bg-surface-200 active:scale-[0.98]
+           transition-all duration-150 ease-out
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 px-3 py-1.5
+           text-surface-500 font-medium rounded-lg
+           hover:bg-surface-100 hover:text-surface-700
+           active:scale-[0.98]
+           transition-all duration-150 ease-out;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5
+           bg-red-50 text-red-600 font-medium rounded-xl
+           border border-red-100
+           hover:bg-red-100 active:scale-[0.98]
+           transition-all duration-150 ease-out;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 bg-white border border-surface-200 rounded-xl
+           text-surface-800 placeholder-surface-400
+           focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent
+           transition-all duration-150;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-surface-100 shadow-card
+           transition-all duration-200 ease-out;
+  }
+
+  .card-hover {
+    @apply hover:shadow-card-hover hover:border-surface-200;
+  }
+
+  /* Badge styles for status and priority */
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 text-xs font-semibold rounded-full;
+  }
+
+  .badge-pending {
+    @apply bg-amber-50 text-amber-700 ring-1 ring-amber-200/50;
+  }
+
+  .badge-progress {
+    @apply bg-blue-50 text-blue-700 ring-1 ring-blue-200/50;
+  }
+
+  .badge-done {
+    @apply bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200/50;
+  }
+
+  .badge-low {
+    @apply bg-slate-50 text-slate-600 ring-1 ring-slate-200/50;
+  }
+
+  .badge-medium {
+    @apply bg-indigo-50 text-indigo-600 ring-1 ring-indigo-200/50;
+  }
+
+  .badge-high {
+    @apply bg-orange-50 text-orange-600 ring-1 ring-orange-200/50;
+  }
+
+  .badge-critical {
+    @apply bg-red-50 text-red-600 ring-1 ring-red-200/50;
+  }
+}
+
+/* ── Scrollbar Styling ───────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-surface-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-surface-400;
+}

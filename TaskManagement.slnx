@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="backend.Tests/TaskManagement.Tests/TaskManagement.Tests.csproj" />
+  <Project Path="backend/TaskManagement.Api.csproj" />
+  <Project Path="docker-compose.dcproj" Id="e4b2f6c8-3a1d-4e5f-9b7c-8d2a1f3e6b4c">
+    <Build />
+  </Project>
+</Solution>
